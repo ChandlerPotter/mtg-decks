@@ -5,24 +5,24 @@ Commander deck from [Archidekt](https://archidekt.com/decks/29224399).
 ## Commander (1)
 - 1 Voja, Jaws of the Conclave
 
-## Creatures (39)
-- 1 Baeloth Barrityl, Entertainer
+## Creatures (40)
+- 1 Allosaurus Shepherd
 - 1 Beast Whisperer
 - 1 Bloom Tender
 - 1 Boreal Druid
 - 1 Bramblewood Paragon
-- 1 Cemetery Prowler
+- 1 Champion of Lambholt
 - 1 Champions of the Perfect
 - 1 Devoted Druid
 - 1 Disciple of Freyalise // Garden of Freyalise
 - 1 Druid of the Anima
+- 1 Dwynen's Elite
 - 1 Elvish Archdruid
 - 1 Elvish Mystic
 - 1 Elvish Warmaster
 - 1 Evolution Witness
 - 1 Ezuri, Renegade Leader
 - 1 Fyndhorn Elves
-- 1 Goblin Anarchomancer
 - 1 Grand Warlord Radha
 - 1 Gyre Sage
 - 1 Incubation Druid
@@ -39,6 +39,7 @@ Commander deck from [Archidekt](https://archidekt.com/decks/29224399).
 - 1 Realmwalker
 - 1 Rishkar, Peema Renegade
 - 1 Selfless Safewright
+- 1 Selvala, Heart of the Wilds
 - 1 Shalai and Hallar
 - 1 Simulacrum Shaper
 - 1 Skyshroud Elf
@@ -55,8 +56,7 @@ Commander deck from [Archidekt](https://archidekt.com/decks/29224399).
 - 1 Sol Ring
 - 1 The Great Henge
 
-## Enchantments (5)
-- 1 All Will Be One
+## Enchantments (4)
 - 1 Annie Joins Up
 - 1 Aura Shards
 - 1 Hit It!
@@ -90,7 +90,8 @@ Commander deck from [Archidekt](https://archidekt.com/decks/29224399).
 - 1 Cinder Glade
 - 1 Command Tower
 - 1 Commercial District
-- 7 Forest
+- 6 Forest
+- 1 Gaea's Cradle
 - 1 Jetmir's Garden
 - 1 Karplusan Forest
 - 1 Lush Portico
@@ -109,3 +110,6 @@ Commander deck from [Archidekt](https://archidekt.com/decks/29224399).
 - 1 Windswept Heath
 - 1 Wooded Foothills
 - 1 Yavimaya, Cradle of Growth
+
+## Sideboard (1)
+- 1 Taunting Elf
